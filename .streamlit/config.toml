@@ -1,0 +1,16 @@
+[theme]
+primaryColor = "#06b6d4"
+backgroundColor = "#0a0e27"
+secondaryBackgroundColor = "#141829"
+textColor = "#e0e7ff"
+font = "sans serif"
+
+[client]
+showErrorDetails = true
+
+[logger]
+level = "info"
+
+[browser]
+serverAddress = "localhost"
+gatherUsageStats = false
